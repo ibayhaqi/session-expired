@@ -131,13 +131,13 @@ Kritik terhadap v2:
 - K2: "you got right" membocorkan arah punchline; pembaca menebak akan ada yang salah sebelum kata terakhir. Kriteria 2 menuntut setup yang tidak membocorkan punchline.
 - K5: sengatan masih sebatas mengulang; belum ada biaya tambahan yang terasa (waktu/ingatan).
 
-Versi v3 (final di main.py): "Session expired. Log in again and redo forty fields from memory; we retained the incorrect one." (99 karakter)
+Versi v3 (final di main.py): "Session expired. Log in again and redo forty fields from memory; we retained the incorrect one." (95 karakter)
 
 Perbaikan v3:
 - K2: setup kini soal usaha ("from memory"), bukan soal benar/salah — twist "retained the incorrect one" datang tanpa diumumkan dan mendarat persis di kata terakhir.
 - K5: "from memory" menambah sengatan konkret: isian harus diingat ulang dari kepala, bukan sekadar diketik ulang.
 - K3: suara birokratis "retained" dipertahankan sebagai penanda khas; sudut memori selektif terbalik tidak berubah.
-- K4: 99 karakter, tidak ada kata yang tidak bekerja; bingkai notifikasi minimal.
+- K4: 95 karakter, tidak ada kata yang tidak bekerja; bingkai notifikasi minimal.
 
 Pemeriksaan ulang berpasangan: v3 tetap mengalahkan B–F dengan alasan yang
 sama seperti A, dan kini unggul juga pada K2 dibanding v1/v2 karena
