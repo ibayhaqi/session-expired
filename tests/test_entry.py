@@ -42,7 +42,7 @@ def main() -> int:
         if keyword not in lowered:
             failures.append(f"missing notice element: {keyword}")
 
-    if not text.endswith("the incorrect one."):
+    if not text.endswith("You were next."):
         failures.append("punchline does not land on the final words")
 
     if failures:

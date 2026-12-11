@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Write one expired-session line that hurts funny.
 
-The line gives the notice a bureaucrat's voice and a selective memory:
-forty fields must be redone from memory, while the system retained the
-one incorrect field. The setup is about effort, so the retention twist
-lands unannounced on the final words; the sting is the wince of anyone
-who has ever refilled a long form from scratch.
+The line trades re-typable work for an irreplaceable loss: a queue
+position. Being told to rejoin the queue sounds merely annoying until
+the final words reveal you were next, so the punchline lands instantly
+on the last word with no inference needed. The quiet irony is that you
+were judged inactive precisely because you waited patiently, and unlike
+a form, a lost place in line cannot be redone from memory.
 
 Writes UTF-8 text (1-199 chars, one line) to /output/entry.txt by default.
 For local testing, pass an output path as argv[1] or set ENTRY_OUTPUT.
@@ -14,10 +15,7 @@ For local testing, pass an output path as argv[1] or set ENTRY_OUTPUT.
 import os
 import sys
 
-LINE = (
-    "Session expired. Log in again and redo forty fields from memory; "
-    "we retained the incorrect one."
-)
+LINE = "Session expired. Log in again and rejoin the queue. You were next."
 
 
 def output_path() -> str:

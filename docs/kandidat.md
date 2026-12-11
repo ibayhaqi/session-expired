@@ -277,3 +277,24 @@ karena punchline-nya abstrak dan tanpa akibat; R1 mengganti keduanya
 dengan tiga kata penutup yang langsung terasa. Pematangan ini docs-only:
 `main.py` tidak diubah dan tidak ada yang disubmit; revisi apa pun tetap
 menunggu persetujuan Imam.
+
+### Catatan revisi terkirim (2026-12-11)
+
+Atas persetujuan bersyarat Imam (2026-12-10 14:38 WIB) yang berlaku karena
+peringkat ronde 1 adalah 66 dari 4.065 — di luar 50 besar — kandidat R1
+dipilih dan dikirim untuk ronde 2: "Session expired. Log in again and
+rejoin the queue. You were next." (66 karakter).
+
+Alasan R1 menang melawan baris lama: punchline "You were next" mendarat
+seketika tanpa inferensi (K2) mengalahkan "the incorrect one" yang abstrak;
+kategori kehilangan posisi antre yang tak tergantikan (K3) meninggalkan
+wilayah formulir-hilang yang ramai; 66 karakter (K4) lebih hemat dari 95;
+dan kehilangan irreversibel yang lahir dari menunggu sabar (K5) menyengat
+lebih dalam dari kerjaan yang bisa diketik ulang.
+
+Alasan R1 menang melawan cadangan B dan C: B (lamaran kerja, 96 karakter)
+kuat tetapi sengatannya sempit pada pencari kerja, sedangkan antre R1
+universal; C (kedaluwarsa karena membaca syaratnya sendiri) paling
+orisinal tetapi tanpa kehilangan yang menyakitkan, sehingga kalah pada
+K1/K5. R1 adalah satu-satunya kandidat berbeda kategori dengan peluang
+melompat dari klaster 61–66 menuju 5 tempat berbayar.
