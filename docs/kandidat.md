@@ -148,3 +148,132 @@ punchline-nya tidak lagi terbocorkan. v3 yang dipakai di `main.py`.
 1. B — "Log in again: the application that asked why you're perfect for the job now asks who you are." (96 karakter) — pakai jika ronde 1 menunjukkan A kalah pada sengatan.
 2. C — "Logged out for inactivity. You were reading our terms. All forty pages. The ones we made you accept to log in." (113 karakter) — pakai jika A kalah pada orisinalitas.
 3. Varian A lebih birokratis: "Session expired. Log in again and redo forty fields from memory; the incorrect one has been retained for your record." — punchline "for your record" menambah ancaman arsip, tapi 119 karakter dan finalnya lebih lembut dari v3; simpan sebagai opsi pematangan lanjutan.
+
+## Pematangan pasca-ronde 1 (2026-12-11, docs-only — TIDAK disubmit)
+
+Hasil ronde 1: peringkat 66 dari 4.065, skor 700332. Tetangga peringkat
+61–65 berskor 700619–702068 — klaster sangat rapat, selisih hanya
+287–1.736 poin. Hadiah hanya 5 tempat ($10/5), jadi polesan kecil tidak
+cukup: revisi harus melompat kategori, bukan menggeser beberapa peringkat.
+Ronde berikutnya Sabtu 12 Des 06:56 WIB; final Minggu 13 Des 06:50 WIB.
+Baris terhitung saat ini (95 karakter, tidak diubah oleh pematangan ini):
+
+> Session expired. Log in again and redo forty fields from memory; we retained the incorrect one.
+
+### Kritik beat demi beat terhadap kriteria juri
+
+Kriteria juri berurutan: (1) rewrite notifikasi yang lucu dan menyakitkan,
+(2) comic timing mendarat di kata terakhir tanpa membocorkan punchline,
+(3) orisinalitas sudut, (4) ekonomi kata tanpa mengulang notifikasi,
+(5) sengatan pengakuan bagi yang kehilangan kerjaan karena layar login.
+
+- Beat 1 — "Session expired. Log in again" (31 karakter): mengulang
+  notifikasi hampir kata per kata sebelum lelucon bekerja. Kriteria 4
+  secara eksplisit menghukum pengulangan notifikasi. Beat ini aman untuk
+  K1 tapi boros; baris-baris teratas kemungkinan mulai langsung di tengah
+  adegan.
+- Beat 2 — "and redo forty fields from memory": "forty fields" konkret dan
+  bagus, tapi generik — tidak ada isian spesifik yang menyakitkan (esai,
+  riwayat gaji, nama gadis ibu). "from memory" menambah usaha, namun ada
+  goyangan logika: mengisi ulang formulir adalah mengetik ulang data yang
+  memang diketahui, bukan ujian ingatan. Sengatannya berhenti di
+  "merepotkan", bukan "tak tergantikan" — kerjaan yang hilang masih bisa
+  diulang, hanya menyebalkan.
+- Beat 3 — "we retained the incorrect one" (beat terlemah): punchline
+  memang mendarat di kata terakhir, tapi (a) abstrak — "the incorrect one"
+  menuntut inferensi setengah detik bahwa ada satu isian salah di antara
+  empat puluh, padahal setup tidak pernah menetapkannya; dalam adu
+  berpasangan, punchline yang butuh inferensi kalah timing dari yang
+  mendarat seketika; (b) tanpa konsekuensi — tidak terjadi apa-apa karena
+  isian salah itu disimpan: tidak dipakai menolakmu, tidak jadi arsip,
+  tidak mengisi otomatis selamanya. Lelucon berakhir pada konsep, bukan
+  pada akibat. Nada birokratis "retained" khas, tapi memperlambat
+  pendaratan. Inilah sebab paling masuk akal baris ini berhenti di 66:
+  sudutnya orisinal (K3 kuat), tetapi K2 dan K5 kalah dari tetangga yang
+  punchline-nya seketika dan berakibat.
+
+Kesimpulan kritik: kelemahan utama bukan sudutnya, melainkan punchline
+yang abstrak dan tak berkonsekuensi, ditambah wilayah "formulir hilang"
+yang ramai di lapangan 4.065 entri. Untuk melompat ke 5 besar, revisi
+perlu jenis kehilangan yang berbeda — yang tak bisa diulang — bukan
+formulir yang lebih rapi.
+
+### Kandidat revisi (peringkat)
+
+#### R1 — Kehilangan posisi antre (DIREKOMENDASIKAN)
+
+> Session expired. Log in again and rejoin the queue. You were next.
+
+66 karakter.
+
+- K1: Kuat — rewrite utuh: sesi kedaluwarsa + perintah login lagi.
+- K2: Sangat kuat — "You were next" sebagai kalimat penutup terpisah
+  mendarat seketika tanpa inferensi; setup "rejoin the queue" tidak
+  membocorkan bahwa posisimu adalah yang paling depan.
+- K3: Sangat kuat — mengganti jenis kehilangan: bukan kerjaan yang bisa
+  diulang, melainkan posisi yang tak tergantikan. Wilayah antre
+  (tiket, janji temu, imigrasi, pendaftaran) jauh dari klaster
+  formulir-hilang yang mendominasi lapangan. Ironinya bekerja diam-diam:
+  kamu dianggap tidak aktif justru karena menunggu dengan sabar.
+- K4: Sangat kuat — 66 karakter, setiap kata bekerja; jauh lebih hemat
+  dari 95 karakter baris terhitung.
+- K5: Sangat kuat — "kamu berikutnya" adalah ringisan universal dan
+  kehilangannya irreversibel: tidak ada "ketik ulang" untuk posisi antre.
+
+Melawan baris terhitung secara berpasangan: R1 menang di K2 (mendarat
+seketika vs butuh inferensi), K3 (kategori kehilangan baru vs wilayah
+ramai), K4 (66 vs 95 karakter), dan K5 (irreversibel vs bisa diulang).
+Ini satu-satunya kandidat yang berbeda kategori, sehingga satu-satunya
+yang masuk akal melompat dari klaster 61–66 menuju 5 tempat berbayar.
+
+#### R2 — Timer ujian yang terus berjalan
+
+> Session expired. Log in again; your answers are gone, but the exam timer kept running.
+
+86 karakter.
+
+- K1: Kuat — rewrite utuh dengan asimetri sebagai mesin sakitnya.
+- K2: Kuat — "kept running" mendarat di akhir; setup tidak membocorkan
+  bahwa waktu berpihak pada sistem.
+- K3: Kuat — asimetri "jawabanmu berhenti, waktunya tidak" adalah sudut
+  yang jarang terjangkau baris formulir generik.
+- K4: Kuat — 86 karakter, tanpa kata sia-sia.
+- K5: Kuat tapi sempit — intensitas sengatannya tinggi bagi peserta
+  ujian, namun audiensnya lebih sempit dari antre R1; juri yang menimbang
+  "anyone" pada K5 bisa memberi R1 keunggulan.
+
+Melawan baris terhitung: menang K2/K3/K5-intensitas, tapi kesempitan
+audiens membuatnya di bawah R1 untuk lompatan ke 5 besar.
+
+#### R3 — Typo jadi arsip permanen (cadangan aman, sudut sama)
+
+> Session expired. Log in again and redo forty fields from memory; the one typo is now your permanent record.
+
+107 karakter.
+
+- K1: Kuat — rewrite sama dengan baris terhitung.
+- K2: Kuat — "permanent record" mendarat di akhir dan "typo" konkret
+  sehingga tidak butuh inferensi seperti "the incorrect one".
+- K3: Sedang — sudut memori selektif yang sama; ini eskalasi, bukan
+  kategori baru.
+- K4: Sedang — 107 karakter, lebih panjang dari baris terhitung.
+- K5: Kuat — konsekuensi arsip permanen memperbaiki kelemahan utama
+  baris terhitung.
+
+Melawan baris terhitung: menang K2/K5 dan kemungkinan menggeser beberapa
+peringkat di klaster rapat 61–66, tetapi karena kategorinya sama dengan
+ratusan entri formulir lain, kecil peluangnya melompat ke 5 besar. Simpan
+sebagai cadangan jika R1/R2 dinilai berisiko pada K1.
+
+### Rekomendasi
+
+R1: "Session expired. Log in again and rejoin the queue. You were next."
+Alasannya: ia memperbaiki ketiga kelemahan sekaligus — punchline seketika
+tanpa inferensi (K2), kategori kehilangan yang tak disentuh klaster
+formulir (K3), dan kehilangan irreversibel yang menyengat lebih dalam
+dari kerjaan yang bisa diketik ulang (K5) — sambil memangkas 29 karakter
+(K4). Baris terhitung kalah bukan karena sudutnya buruk, melainkan
+karena punchline-nya abstrak dan tanpa akibat; R1 mengganti keduanya
+dengan tiga kata penutup yang langsung terasa. Pematangan ini docs-only:
+`main.py` tidak diubah dan tidak ada yang disubmit; revisi apa pun tetap
+menunggu persetujuan Imam.
