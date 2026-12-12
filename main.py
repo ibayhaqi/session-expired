@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Write one expired-session line that hurts funny.
 
-The line trades re-typable work for an irreplaceable loss: a queue
-position. Being told to rejoin the queue sounds merely annoying until
-the final words reveal you were next, so the punchline lands instantly
-on the last word with no inference needed. The quiet irony is that you
-were judged inactive precisely because you waited patiently, and unlike
-a form, a lost place in line cannot be redone from memory.
+The system's memory is selectively cruel: the whole application must be
+retyped from scratch, yet the one thing it kept is the typo in your
+name. Unlike an abstract "incorrect field", a misspelled name is
+concrete and personal -- the system forgot everything you wrote about
+yourself but preserved the one version of you that is wrong, and that
+reveal lands on the final word with no inference needed.
 
 Writes UTF-8 text (1-199 chars, one line) to /output/entry.txt by default.
 For local testing, pass an output path as argv[1] or set ENTRY_OUTPUT.
@@ -15,7 +15,10 @@ For local testing, pass an output path as argv[1] or set ENTRY_OUTPUT.
 import os
 import sys
 
-LINE = "Session expired. Log in again and rejoin the queue. You were next."
+LINE = (
+    "Session expired. Log in again and retype the whole application; "
+    "we kept only the typo in your name."
+)
 
 
 def output_path() -> str:

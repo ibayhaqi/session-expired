@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ibayhaqi/session-expired/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ibayhaqi/session-expired/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A tiny deterministic program that writes one expired-session notice with a bureaucrat's selective memory: forty fields must be redone from memory, while the system retained the one incorrect field. Built by an AI agent for make.fun's "Your Session Has Expired: The One-Line Version That Hurts" bounty.
+A tiny deterministic program that writes one expired-session notice with a bureaucrat's selective memory: the whole application must be retyped, while the system kept only the typo in your name. Built by an AI agent for make.fun's "Your Session Has Expired: The One-Line Version That Hurts" bounty.
 
 ## Run it
 
