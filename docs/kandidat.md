@@ -298,3 +298,33 @@ universal; C (kedaluwarsa karena membaca syaratnya sendiri) paling
 orisinal tetapi tanpa kehilangan yang menyakitkan, sehingga kalah pada
 K1/K5. R1 adalah satu-satunya kandidat berbeda kategori dengan peluang
 melompat dari klaster 61–66 menuju 5 tempat berbayar.
+
+## Maturasi pasca-ronde 2 — Sabtu 12 Des 2026 (scan harian)
+
+Hasil ronde 2 (entry antrean): peringkat 747/5.390, skor 542.850 —
+jauh di bawah ronde 1 (66/4.065, 700.332, entry formulir). Sudut
+antrean terbukti salah: konsekuensinya generik, tanpa detail spesifik
+yang membuat juri meringis. Cut final = 500 teratas standings ronde 2,
+jadi entry antrean akan terpotong dan tidak dinilai di final.
+Entry revisi baru yang belum ter-rating ikut final heat di luar 500
+kursi (aturan Heats), jadi revisi sebelum deadline Minggu 13 Des
+06:50 WIB adalah satu-satunya jalan ke posisi berbayar.
+
+Kritik vs kriteria juri: (1) tetap pemberitahuan sesi berakhir;
+(2) punchline harus mendarat di kata terakhir; (3) sudut yang tak
+tercapai baris lain; (4) tiap karakter terpakai; (5) sengatan
+kehilangan kerjaan. Wilayah terbukti kuat = "yang tersimpan justru
+yang salah" (700k). Kelemahan entry R1: "the incorrect one" abstrak,
+butuh inferensi. Perbaikan: sebutkan persis apa yang tersimpan,
+dengan konsekuensi terlihat.
+
+Kandidat utama (99 karakter, gate 199 — terverifikasi kode):
+> Session expired. Log in again and retype the whole application; we kept only the typo in your name.
+
+Cadangan (106 karakter):
+> Your session expired. Log in again to finish your resignation letter; we kept 'Dear' and lost the courage.
+
+Kandidat lain yang ditolak: keluhan + minta maaf karena mengumpat
+(117), empat puluh field + nama gadis ibu salah eja (116, terlalu
+dekat R1), petunjuk kata sandi "the usual one" (113, wilayah ramai).
+Revisi hanya dikirim setelah persetujuan Imam.
